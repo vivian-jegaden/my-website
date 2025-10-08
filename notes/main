@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/home-background.css">
+    <link rel="icon" href="images/logos/nyarch.svg">
+    <title>Vivian - Home</title>
+</head>
+<body>
+    <div id="background">
+        <div class="grid-background">
+            <div class="glow-points"></div>
+        </div>
+    </div>
+    <div class="content glassmorphism">
+        <img class="profile" src="images/photo.jpg" alt="Photo of Vivian">
+        <h1>Hi, I'm Vivian!</h1>
+        <div class="part glassmorphism">
+            <h2>Contact me</h2>
+            <div class="Buttons">
+                <a class="btn contact-btn glassmorphism" href="https://github.com/vivian-jegaden" target="_blank">
+                    <img src="images/icons/github.svg" alt="GitHub" class="icon">
+                    <span>GitHub</span>
+                </a>
+                <a class="btn contact-btn glassmorphism" href="https://linkedin.com/in/vivian-jegaden" target="_blank">
+                    <img src="images/icons/linkedin.svg" alt="LinkedIn" class="icon">
+                    <span>LinkedIn</span>
+                </a>
+                <a class="btn contact-btn glassmorphism" href="mailto:vivian.jegaden@protonmail.com">
+                    <img src="images/icons/mail.svg" alt="Mail" class="icon">
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+        <div class="part glassmorphism">
+            <h2>projects</h2>
+            <div class="Buttons">
+                <a class="btn contact-btn glassmorphism" href="notes/main.html" target="_blank">
+                    <img src="images/icons/writing-icon.svg" alt="GitHub" class="icon">
+                    <span>Mes Notes</span>
+                </a>
+                <a class="btn contact-btn glassmorphism" href="https://linkedin.com/in/vivian-jegaden" target="_blank">
+                    <img src="images/icons/linkedin.svg" alt="LinkedIn" class="icon">
+                    <span>LinkedIn</span>
+                </a>
+                <a class="btn contact-btn glassmorphism" href="mailto:vivian.jegaden@protonmail.com">
+                    <img src="images/icons/mail.svg" alt="Mail" class="icon">
+                    <span>Email</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <script src="js/home-background.js"></script>
+</body>
+</html>
+
